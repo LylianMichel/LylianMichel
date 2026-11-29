@@ -20,7 +20,7 @@ J'aime construire des projets de A à Z, de la logique métier et des bases de d
 
 - 🎓 En 2ᵉ année de **BUT Informatique** à l'IUT de Lens.
 - 🧩 J'apprends en développant des projets personnels et en équipe.
-- 🎯 Je recherche un **stage en développement à partir d'avril 2027**.
+- 🎯 Je recherche un **stage en développement de 8 à 10 semaines à partir du 12 avril 2027**.
 - 📱 Je m'intéresse aussi au développement mobile.
 
 ### 🛠️ Technologies & outils
