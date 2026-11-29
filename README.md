@@ -60,9 +60,9 @@ J'aime construire des projets de A à Z, de la logique métier et des bases de d
 
 | Projet | Description | Technologies |
 | :--- | :--- | :--- |
-| **Yorivai** *(anciennement AniVault)* | Plateforme pour découvrir des animés et gérer sa liste de suivi. [Voir l'ancienne version](https://anivault-blush.vercel.app/). | React, TypeScript, Node.js, PostgreSQL |
-| **The World Defence** | Tower defense en pixel art : défendre son monde en traversant les époques. Projet en cours de recréation sous Unity. | Unity, C# |
-| **Le Temple** | Projet de plateforme de réservation de massages et de soins pour un institut / spa. | Développement web |
+| **[Yorivai](https://github.com/LylianMichel/Yorivai)** *(anciennement AniVault)* | Plateforme pour découvrir des animés et gérer sa liste de suivi. [Voir l'ancienne version](https://anivault-blush.vercel.app/). | React, TypeScript, Node.js, PostgreSQL |
+| **[The World Defence](https://github.com/LylianMichel/The_World_Defence)** | Tower defense en pixel art : défendre son monde en traversant les époques. Projet en cours de recréation sous Unity. | Unity, C# |
+| **[Le Temple](https://github.com/LylianMichel/Le_temple)** | Projet de plateforme de réservation de massages et de soins pour un institut / spa. | Développement web |
 | **[Mon portfolio](https://portfolio-lylian-michel.vercel.app/)** | Présentation de mon parcours, de mes projets et de mes compétences. | React, TypeScript, Tailwind CSS |
 
 ### 📬 Me contacter
